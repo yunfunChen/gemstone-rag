@@ -1,0 +1,102 @@
+{
+  "timestamp": "2025-08-10T03:51:16.544626",
+  "total_duration": 7.155867338180542,
+  "summary": {
+    "total_tests": 8,
+    "passed_tests": 7,
+    "failed_tests": 1,
+    "success_rate": 0.875
+  },
+  "categories": {
+    "unknown": {
+      "total": 8,
+      "passed": 7,
+      "failed": 1
+    }
+  },
+  "test_results": [
+    {
+      "name": "導入測試",
+      "category": "unknown",
+      "status": "passed",
+      "duration": 4.767537355422974,
+      "error_message": null,
+      "start_time": 1754769069.388774,
+      "end_time": 1754769074.1563113,
+      "details": {}
+    },
+    {
+      "name": "Mock組件測試",
+      "category": "unknown",
+      "status": "passed",
+      "duration": 0.09358882904052734,
+      "error_message": null,
+      "start_time": 1754769074.156323,
+      "end_time": 1754769074.2499118,
+      "details": {}
+    },
+    {
+      "name": "完整RAG工作流程",
+      "category": "unknown",
+      "status": "passed",
+      "duration": 0.10753989219665527,
+      "error_message": null,
+      "start_time": 1754769074.2499247,
+      "end_time": 1754769074.3574646,
+      "details": {}
+    },
+    {
+      "name": "UI組件測試",
+      "category": "unknown",
+      "status": "failed",
+      "duration": 0.21993279457092285,
+      "error_message": null,
+      "start_time": 1754769074.357483,
+      "end_time": 1754769074.5774157,
+      "details": {}
+    },
+    {
+      "name": "響應時間測試",
+      "category": "unknown",
+      "status": "passed",
+      "duration": 0.00016355514526367188,
+      "error_message": null,
+      "start_time": 1754769074.5774326,
+      "end_time": 1754769074.5775962,
+      "details": {}
+    },
+    {
+      "name": "併發處理測試",
+      "category": "unknown",
+      "status": "passed",
+      "duration": 0.0030565261840820312,
+      "error_message": null,
+      "start_time": 1754769074.5776038,
+      "end_time": 1754769074.5806603,
+      "details": {}
+    },
+    {
+      "name": "OpenAI整合測試",
+      "category": "unknown",
+      "status": "passed",
+      "duration": 1.9616961479187012,
+      "error_message": null,
+      "start_time": 1754769074.58068,
+      "end_time": 1754769076.542376,
+      "details": {}
+    },
+    {
+      "name": "Streamlit整合測試",
+      "category": "unknown",
+      "status": "passed",
+      "duration": 0.0022153854370117188,
+      "error_message": null,
+      "start_time": 1754769076.5423882,
+      "end_time": 1754769076.5446036,
+      "details": {}
+    }
+  ],
+  "recommendations": [
+    "📝 有 1 個測試失敗，需要關注。"
+  ]
+}

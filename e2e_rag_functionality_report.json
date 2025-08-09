@@ -1,0 +1,236 @@
+{
+  "timestamp": "2025-08-10 03:38:19",
+  "test_config": {
+    "test_queries": 5,
+    "knowledge_base": 4,
+    "vector_dimension": 384
+  },
+  "results": {
+    "query_processing": [
+      {
+        "original_length": 11,
+        "processed_length": 54,
+        "processing_time": 0.0001621246337890625,
+        "contains_question_words": true,
+        "category": "diamond",
+        "difficulty": "basic"
+      },
+      {
+        "original_length": 11,
+        "processed_length": 96,
+        "processing_time": 8.940696716308594e-05,
+        "contains_question_words": false,
+        "category": "comparison",
+        "difficulty": "intermediate"
+      },
+      {
+        "original_length": 12,
+        "processed_length": 96,
+        "processing_time": 7.867813110351562e-05,
+        "contains_question_words": true,
+        "category": "jade",
+        "difficulty": "intermediate"
+      },
+      {
+        "original_length": 15,
+        "processed_length": 14,
+        "processing_time": 3.981590270996094e-05,
+        "contains_question_words": true,
+        "category": "pearl",
+        "difficulty": "basic"
+      },
+      {
+        "original_length": 16,
+        "processed_length": 56,
+        "processing_time": 6.175041198730469e-05,
+        "contains_question_words": true,
+        "category": "ruby",
+        "difficulty": "advanced"
+      }
+    ],
+    "retrieval_quality": [
+      {
+        "query": "什麼是鑽石的4C標準？",
+        "category": "diamond",
+        "retrieved_docs": 2,
+        "relevant_docs": 1,
+        "precision": 0.5,
+        "keyword_coverage": 1.0,
+        "avg_similarity": 0.07465797120656034,
+        "top_similarity": 0.11277329792048124
+      },
+      {
+        "query": "紅寶石和鑽石的硬度比較",
+        "category": "comparison",
+        "retrieved_docs": 2,
+        "relevant_docs": 1,
+        "precision": 0.5,
+        "keyword_coverage": 0.16666666666666666,
+        "avg_similarity": 0.03107697021117575,
+        "top_similarity": 0.039759139018720274
+      },
+      {
+        "query": "如何鑑別翡翠A貨和B貨？",
+        "category": "jade",
+        "retrieved_docs": 2,
+        "relevant_docs": 0,
+        "precision": 0.0,
+        "keyword_coverage": 0.0,
+        "avg_similarity": 0.028293827672449434,
+        "top_similarity": 0.030506831987224033
+      },
+      {
+        "query": "珍珠品質評估的主要因素有哪些？",
+        "category": "pearl",
+        "retrieved_docs": 2,
+        "relevant_docs": 2,
+        "precision": 1.0,
+        "keyword_coverage": 0.8,
+        "avg_similarity": 0.11503389470811401,
+        "top_similarity": 0.1556166655457027
+      },
+      {
+        "query": "緬甸紅寶石為什麼被認為是最好的？",
+        "category": "ruby",
+        "retrieved_docs": 2,
+        "relevant_docs": 2,
+        "precision": 1.0,
+        "keyword_coverage": 0.6,
+        "avg_similarity": -0.01181168025922796,
+        "top_similarity": -0.00483429154940089
+      }
+    ],
+    "answer_generation": [
+      {
+        "query": "什麼是鑽石的4C標準？",
+        "category": "diamond",
+        "answer": "鑽石切工是4C中最重要的因素，決定了鑽石的火彩和亮度。好的切工能最大化光線反射，包括理想切工、優良切工等級別。",
+        "metrics": {
+          "relevance_score": 0.3983333333333333,
+          "completeness_score": 0.6875,
+          "response_time": 0.00025153160095214844,
+          "keyword_coverage": 0.3333333333333333
+        }
+      },
+      {
+        "query": "紅寶石和鑽石的硬度比較",
+        "category": "comparison",
+        "answer": "鑽石切工是4C中最重要的因素，決定了鑽石的火彩和亮度。好的切工能最大化光線反射，包括理想切工、優良切工等級別。",
+        "metrics": {
+          "relevance_score": 0.2816666666666667,
+          "completeness_score": 0.9166666666666666,
+          "response_time": 0.00020933151245117188,
+          "keyword_coverage": 0.16666666666666666
+        }
+      },
+      {
+        "query": "如何鑑別翡翠A貨和B貨？",
+        "category": "jade",
+        "answer": "鑽石切工是4C中最重要的因素，決定了鑽石的火彩和亮度。好的切工能最大化光線反射，包括理想切工、優良切工等級別。",
+        "metrics": {
+          "relevance_score": 0.165,
+          "completeness_score": 0.55,
+          "response_time": 0.00016832351684570312,
+          "keyword_coverage": 0.0
+        }
+      },
+      {
+        "query": "珍珠品質評估的主要因素有哪些？",
+        "category": "pearl",
+        "answer": "鑽石切工是4C中最重要的因素，決定了鑽石的火彩和亮度。好的切工能最大化光線反射，包括理想切工、優良切工等級別。",
+        "metrics": {
+          "relevance_score": 0.165,
+          "completeness_score": 0.7857142857142857,
+          "response_time": 0.00017380714416503906,
+          "keyword_coverage": 0.0
+        }
+      },
+      {
+        "query": "緬甸紅寶石為什麼被認為是最好的？",
+        "category": "ruby",
+        "answer": "鑽石切工是4C中最重要的因素，決定了鑽石的火彩和亮度。好的切工能最大化光線反射，包括理想切工、優良切工等級別。",
+        "metrics": {
+          "relevance_score": 0.165,
+          "completeness_score": 0.6111111111111112,
+          "response_time": 0.00016307830810546875,
+          "keyword_coverage": 0.0
+        }
+      }
+    ],
+    "query_types": {
+      "factual": {
+        "test_cases": 2,
+        "avg_keyword_coverage": 0.5,
+        "avg_length_score": 0.5776785714285715,
+        "avg_answer_length": 43.0
+      },
+      "comparative": {
+        "test_cases": 1,
+        "avg_keyword_coverage": 1.0,
+        "avg_length_score": 0.7833333333333333,
+        "avg_answer_length": 47.0
+      },
+      "procedural": {
+        "test_cases": 1,
+        "avg_keyword_coverage": 0.4,
+        "avg_length_score": 0.41,
+        "avg_answer_length": 41.0
+      },
+      "analytical": {
+        "test_cases": 1,
+        "avg_keyword_coverage": 0.0,
+        "avg_length_score": 0.5222222222222223,
+        "avg_answer_length": 47.0
+      }
+    },
+    "edge_cases": [
+      {
+        "case_name": "空查詢",
+        "query": "",
+        "answer": "根據提供的文檔資訊，我會為您提供準確且有據可查的回答。請注意，所有回答都基於權威的寶石學資料。",
+        "response_time": 1.5974044799804688e-05,
+        "status": "success",
+        "answer_length": 47
+      },
+      {
+        "case_name": "超長查詢",
+        "query": "什麼是鑽石？什麼是鑽石？什麼是鑽石？什麼是鑽石？什麼是鑽石？什麼是鑽石？什麼是鑽石？什麼是鑽石？什麼是鑽石？什麼是鑽石？什麼是鑽石？什麼是鑽石？什麼是鑽石？什麼是鑽石？什麼是鑽石？什麼是鑽石？什麼是鑽石？什麼是鑽石？什麼是鑽石？什麼是鑽石？什麼是鑽石？什麼是鑽石？什麼是鑽石？什麼是鑽石？什麼是鑽石？什麼是鑽石？什麼是鑽石？什麼是鑽石？什麼是鑽石？什麼是鑽石？什麼是鑽石？什麼是鑽石？什麼是鑽石？什麼是鑽石？什麼是鑽石？什麼是鑽石？什麼是鑽石？什麼是鑽石？什麼是鑽石？什麼是鑽石？什麼是鑽石？什麼是鑽石？什麼是鑽石？什麼是鑽石？什麼是鑽石？什麼是鑽石？什麼是鑽石？什麼是鑽石？什麼是鑽石？什麼是鑽石？",
+        "answer": "根據提供的資料，這是一個關於寶石知識的定義性問題。我會基於相關文檔提供準確的解答。",
+        "response_time": 1.0251998901367188e-05,
+        "status": "success",
+        "answer_length": 41
+      },
+      {
+        "case_name": "無關查詢",
+        "query": "今天天氣怎麼樣？",
+        "answer": "這是一個程序性問題，我會基於專業知識提供詳細的步驟說明。",
+        "response_time": 4.76837158203125e-06,
+        "status": "success",
+        "answer_length": 28
+      },
+      {
+        "case_name": "多語言查詢",
+        "query": "What is diamond 4C standard?",
+        "answer": "根據提供的文檔資訊，我會為您提供準確且有據可查的回答。請注意，所有回答都基於權威的寶石學資料。",
+        "response_time": 3.814697265625e-06,
+        "status": "success",
+        "answer_length": 47
+      },
+      {
+        "case_name": "模糊查詢",
+        "query": "那個閃閃發光的石頭",
+        "answer": "根據提供的文檔資訊，我會為您提供準確且有據可查的回答。請注意，所有回答都基於權威的寶石學資料。",
+        "response_time": 4.291534423828125e-06,
+        "status": "success",
+        "answer_length": 47
+      }
+    ]
+  },
+  "summary": {
+    "avg_processing_time": 8.635520935058593e-05,
+    "avg_precision": 0.6,
+    "avg_relevance": 0.23500000000000001,
+    "avg_response_time": 0.00019321441650390624,
+    "edge_case_success_rate": 1.0
+  }
+}

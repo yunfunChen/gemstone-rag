@@ -1,0 +1,13 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(python:*)",
+      "Bash(streamlit run:*)",
+      "Bash(del test_mockllm_simple.py test_rag_fix.py)",
+      "Bash(rm:*)",
+      "Bash(chcp:*)",
+      "Bash(pip install:*)"
+    ],
+    "deny": []
+  }
+}

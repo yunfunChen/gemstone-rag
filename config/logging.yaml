@@ -1,0 +1,26 @@
+# logging.yaml
+version: 1
+formatters:
+  standard:
+    format: "[%(asctime)s] [%(levelname)s] %(name)s: %(message)s"
+handlers:
+  console:
+    class: logging.StreamHandler
+    formatter: standard
+    level: INFO
+loggers:
+  document_processor:
+    handlers: [console]
+    level: DEBUG
+    propagate: no
+  vector_store:
+    handlers: [console]
+    level: DEBUG
+    propagate: no
+  query_engine:
+    handlers: [console]
+    level: DEBUG
+    propagate: no
+root:
+  handlers: [console]
+  level: INFO

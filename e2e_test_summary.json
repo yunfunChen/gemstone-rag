@@ -1,0 +1,16 @@
+{
+  "timestamp": "2025-08-09 01:09:09",
+  "total_tests": 1,
+  "successful_tests": 0,
+  "failed_tests": 1,
+  "success_rate": 0.0,
+  "total_duration": 3.4821412563323975,
+  "test_results": [
+    {
+      "status": "failed",
+      "duration": 3.4821412563323975,
+      "module": "performance_benchmark",
+      "error": "Can't instantiate abstract class MockLLM without an implementation for abstract method '_generate'"
+    }
+  ]
+}

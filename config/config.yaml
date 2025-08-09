@@ -1,0 +1,123 @@
+# GemStone Expert RAG 系統配置
+
+# 語言模型配置
+llm:
+  provider: "openai"
+  model: "gpt-3.5-turbo"
+  temperature: 0.1
+  max_tokens: 1000
+  top_p: 0.9
+
+# 嵌入模型配置
+embeddings:
+  provider: "openai"
+  model: "text-embedding-ada-002"
+  chunk_size: 1000
+  chunk_overlap: 200
+
+# 向量資料庫配置
+vector_store:
+  provider: "chroma"
+  collection_name: "gemstone_knowledge"
+  persist_directory: "data/vector_db"
+  distance_function: "cosine"
+
+# 檢索配置
+retrieval:
+  strategy: "hybrid"  # vector, keyword, hybrid
+  top_k: 5
+  similarity_threshold: 0.7
+  rerank: true
+  
+  # 混合檢索權重
+  hybrid_weights:
+    vector: 0.7
+    keyword: 0.3
+
+# RAG 管道配置
+rag:
+  chain_type: "stuff"  # stuff, map_reduce, refine
+  return_source_documents: true
+  max_context_length: 4000
+
+# 文檔處理配置
+document_processing:
+  supported_formats: 
+    - "pdf"
+    - "docx"
+    - "txt"
+    - "md"
+    - "html"
+  
+  # 文本分割配置
+  text_splitter:
+    type: "recursive_character"
+    chunk_size: 1000
+    chunk_overlap: 200
+    separators: ["\n\n", "\n", " ", ""]
+
+# Web 爬蟲配置
+web_scraper:
+  user_agent: "GemStone-RAG-Bot/1.0"
+  delay: 1.0
+  max_pages: 100
+  allowed_domains: 
+    - "example-gemstone-site.com"
+  
+# 評估配置
+evaluation:
+  metrics:
+    - "faithfulness"
+    - "answer_relevancy"
+    - "context_precision"
+    - "context_recall"
+    - "rouge"
+    - "bert_score"
+  
+  test_set_size: 100
+  evaluation_frequency: "daily"
+
+# 監控和日誌配置
+monitoring:
+  log_level: "INFO"
+  log_file: "logs/gemstone_rag.log"
+  enable_wandb: false
+  enable_mlflow: false
+  
+  # 性能指標
+  track_metrics:
+    - "query_response_time"
+    - "retrieval_accuracy"
+    - "user_satisfaction"
+
+# UI 配置
+streamlit:
+  page_title: "GemStone Expert"
+  page_icon: "💎"
+  layout: "wide"
+  sidebar_state: "expanded"
+  
+  # 主題配置
+  theme:
+    primaryColor: "#1f77b4"
+    backgroundColor: "#ffffff"
+    secondaryBackgroundColor: "#f0f2f6"
+    textColor: "#262730"
+
+# 安全配置
+security:
+  api_rate_limit: 100  # requests per minute
+  max_file_size: "10MB"
+  allowed_file_types: ["pdf", "docx", "txt", "md"]
+  
+# 快取配置
+cache:
+  enable_cache: true
+  cache_type: "memory"  # memory, redis
+  cache_ttl: 3600  # seconds
+
+# 資料庫配置 (可選)
+database:
+  enable: false
+  type: "sqlite"
+  path: "data/gemstone_rag.db"

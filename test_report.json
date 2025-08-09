@@ -1,0 +1,43 @@
+{
+  "timestamp": "2025-08-08 23:48:00",
+  "system_info": {
+    "project_path": "C:\\Users\\t9202\\Desktop\\gemstone_rag",
+    "python_version": "3.13.5"
+  },
+  "data_status": {
+    "found_files": 4,
+    "total_files": 4,
+    "completion_rate": 1.0
+  },
+  "test_results": {
+    "document_processing": true,
+    "embedding": true,
+    "rag_pipeline": true
+  },
+  "faq_stats": {
+    "total_questions": 50,
+    "categories": {
+      "basic_knowledge": 22,
+      "technical_specs": 22,
+      "comparison_analysis": 6
+    },
+    "difficulties": {
+      "beginner": 7,
+      "intermediate": 30,
+      "advanced": 13
+    },
+    "gemstone_types": {
+      "general": 12,
+      "diamond": 11,
+      "colored_stone": 14,
+      "jade": 5,
+      "pearl": 7,
+      "organic": 1
+    }
+  },
+  "summary": {
+    "passed_tests": 3,
+    "total_tests": 3,
+    "overall_status": "PASS"
+  }
+}

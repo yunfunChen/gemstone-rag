@@ -1,0 +1,40 @@
+# 端到端測試所需的額外依賴項
+# 這些包是執行完整端到端測試套件所需的
+
+# 系統監控
+psutil>=5.9.0
+
+# 並發處理（Python內建，但確保版本支援）
+concurrent.futures
+
+# 統計計算（已包含在requirements.txt中）
+numpy>=1.24.3
+
+# 測試框架（已包含在requirements.txt中）  
+pytest>=7.4.4
+pytest-cov>=4.1.0
+
+# 數據處理（已包含在requirements.txt中）
+pandas>=2.1.4
+
+# 臨時文件處理（Python內建）
+tempfile
+shutil
+pathlib
+
+# JSON和時間處理（Python內建）
+json
+time
+threading
+
+# 正則表達式（Python內建）
+re
+
+# 數學運算（Python內建）
+math
+random
+
+# 其他實用工具
+dataclasses  # Python 3.7+ 內建
+typing       # Python內建
+contextlib   # Python內建
